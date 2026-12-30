@@ -1,0 +1,6 @@
+interface:
+  display_name: "论文阅读（泛读/精读）"
+  short_description: "泛读说明讲什么、值不值得细读；精读讲透方法并核对证明与实验"
+  default_prompt: "使用 $research-paper-reading 阅读我给出的论文。"
+policy:
+  allow_implicit_invocation: true
