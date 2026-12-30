@@ -63,7 +63,7 @@ ln -s "$PWD/research-paper-reading" ~/.agents/skills/research-paper-reading
 
 ## 来源
 
-本技能由 [paper-deep-reading](https://github.com/windyvictor/paper-deep-reading) 的精读和泛读两个技能合并重写而来，方法来源与致谢见该仓库的说明。
+本技能由 [paper-deep-reading](https://github.com/windyvictor/research-skillbox/tree/5be0ff7/skills/paper-deep-reading) 的精读和泛读两个技能合并重写而来，方法来源与致谢见该仓库的说明。
 
 ## 许可
 

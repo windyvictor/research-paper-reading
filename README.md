@@ -64,7 +64,7 @@ Not yet tested: hosts other than Codex, English prompts, scanned PDFs, links or 
 
 ## Origin
 
-This skill merges and rewrites the deep and broad reading skills in [paper-deep-reading](https://github.com/windyvictor/paper-deep-reading). See that repository for method sources and acknowledgments.
+This skill merges and rewrites the deep and broad reading skills in [paper-deep-reading](https://github.com/windyvictor/research-skillbox/tree/5be0ff7/skills/paper-deep-reading). See that historical version for method sources and acknowledgments.
 
 ## License
 

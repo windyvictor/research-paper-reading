@@ -2,7 +2,7 @@
 
 ## 1.0.0 — 2026-12-30
 
-首个版本，由 [paper-deep-reading](https://github.com/windyvictor/paper-deep-reading) 的精读和泛读两个技能合并重写而来。
+首个版本，由 [paper-deep-reading](https://github.com/windyvictor/research-skillbox/tree/5be0ff7/skills/paper-deep-reading) 的精读和泛读两个技能合并重写而来。
 
 ### 合并与精简
 - 两个技能合成一个，按用户的说法定泛读或精读。没说深浅时按泛读处理，并指出最值得精读的部分。
